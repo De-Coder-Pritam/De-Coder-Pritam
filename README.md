@@ -54,8 +54,12 @@ I'm an **engineer who teaches**. I build backend applications with **Java and Sp
 ### 📊 GitHub stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=De-Coder-Pritam&show_icons=true&include_all_commits=true&count_private=true&bg_color=111216&title_color=FFC82E&icon_color=FA9620&text_color=E6E6E6&border_color=2A2A30&hide_border=false" height="160" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=De-Coder-Pritam&layout=compact&card_width=320&langs_count=5&bg_color=111216&title_color=FFC82E&text_color=E6E6E6&border_color=2A2A30&hide_border=false" height="160" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=De-Coder-Pritam&theme=gruvbox" height="170" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=De-Coder-Pritam&theme=gruvbox" height="170" alt="Top languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=De-Coder-Pritam&background=111216&border=2A2A30&stroke=2A2A30&ring=FFC82E&fire=FA9620&currStreakNum=FFC82E&currStreakLabel=FFC82E&sideNums=E6E6E6&sideLabels=E6E6E6&dates=9A9AA0" height="170" alt="GitHub streak" />
 </div>
 
 ---
